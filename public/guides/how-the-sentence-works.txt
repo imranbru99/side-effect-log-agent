@@ -1,0 +1,7 @@
+Afterword files one sentence, and only one.
+
+Share this note with your clinician.
+
+The SIDE_NOTE job writes that sentence when the same symptom word appears on two different days for the same medicine name, copied exactly from the bottle. It does not change a dose, tell you to stop a medicine, or diagnose.
+
+When the noteEnabled flag is off, the job records a skip and does not write the sentence.
